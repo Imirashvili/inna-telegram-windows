@@ -1,0 +1,8 @@
+node_modules/
+runtime/
+*.exe
+*.dpapi
+*.log
+.env*
+access-*.json
+account-*.json
